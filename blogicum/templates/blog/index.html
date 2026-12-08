@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<h1>Недавние публикации</h1>{% for post in page_obj %}{% include 'includes/post_card.html' %}{% empty %}<p>Пока нет доступных публикаций.</p>{% endfor %}{% include 'includes/paginator.html' %}{% endblock %}
